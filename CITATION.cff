@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these results or the program, please cite them as below."
+title: "Fast and slow clocks in anisotropic quantum cosmology: what holds for every boundary condition"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-31
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-two-clocks"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Fast and slow clocks in anisotropic quantum cosmology: what holds for every boundary condition"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-two-clocks"
